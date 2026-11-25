@@ -1114,37 +1114,37 @@ import { useState } from 'react';
 
 // FULL DATA FROM IMAGE (August 01, 2026 - August 31, 2026)
 const scheduleData = [
-  { date: '01.08.2026', day: 'Saturday', reg: 'TMA-01', mandram: 'ஆரணி பொது', district: 'திருவண்ணாமலை' },
-  { date: '02.08.2026', day: 'Sunday', reg: 'KA', mandram: 'J.C. Nagar', district: 'Karnataka' },
-  { date: '03.08.2026', day: 'Monday', reg: 'KA-648', mandram: 'Voccaleri', district: 'Karnataka' },
-  { date: '04.08.2026', day: 'Tuesday', reg: 'MN-06', mandram: 'செங்குன்றம் - அம்பேத்கர் நகர்', district: 'வட சென்னை' },
-  { date: '05.08.2026', day: 'Wednesday', reg: 'MCI-14', mandram: 'கோயம்பேடு', district: 'மத்திய சென்னை' },
-  { date: '06.08.2026', day: 'Thursday', reg: 'KA-531', mandram: 'Kurubarapet', district: 'Karnataka' },
-  { date: '07.08.2026', day: 'Friday', reg: 'DG-7', mandram: 'சிவிகிரிப்பட்டி', district: 'திண்டுக்கல்' },
-  { date: '08.08.2026', day: 'Saturday', reg: 'VR-13', mandram: 'சாத்தூர்', district: 'விருதுநகர்' },
-  { date: '09.08.2026', day: 'Sunday', reg: 'KS-176', mandram: 'விளங்காமுடி', district: 'கிருஷ்ணகிரி தெற்கு' },
-  { date: '10.08.2026', day: 'Monday', reg: 'KRW-03', mandram: 'கரூர் மகளிர்', district: 'கரூர்' },
-  { date: '11.08.2026', day: 'Tuesday', reg: 'TIW-29 & TIS-57', mandram: 'கேத்தாண்டப்பட்டி & மேட்டுக்கணியூர்', district: 'திருப்பத்தூர்' },
-  { date: '12.08.2026', day: 'Wednesday', reg: 'SS-01, SS-11, SS-12, SS-65, SS-04, SS-23, SS-61, SS-62', mandram: 'ஆடி அமாவாசை வேள்வி - பாரதி நகர், ஹுட்கோ காலனி, ஓம்சக்தி நகர், சுந்தராபுரம் சக்திபீடங்கள் - கோவை மாவட்டம். திருப்பூர், புஷ்பவனம், வெள்ளக்கோவில், உடுமலைப்பேட்டை சக்திபீடங்கள் - திருப்பூர் மாவட்டம்.', district: 'கோவை & திருப்பூர்' },
-  { date: '13.08.2026', day: 'Thursday', reg: 'CB & TP', mandram: 'ஆடிப்பூர பெருவிழா - கோவை & திருப்பூர் மாவட்ட மன்றங்கள்', district: 'கோவை & திருப்பூர்' },
-  { date: '14.08.2026', day: 'Friday', reg: 'CB & TP', mandram: 'ஆடிப்பூர பெருவிழா - கோவை & திருப்பூர் மாவட்ட மன்றங்கள்', district: 'கோவை & திருப்பூர்' },
-  { date: '15.08.2026', day: 'Saturday', reg: 'CB & TP', mandram: 'ஆடிப்பூர பெருவிழா - கோவை & திருப்பூர் மாவட்ட மன்றங்கள்', district: 'கோவை & திருப்பூர்' },
-  { date: '16.08.2026', day: 'Sunday', reg: 'TKW-03', mandram: 'மேலகரம்', district: 'தென்காசி' },
-  { date: '17.08.2026', day: 'Monday', reg: 'PDW-16', mandram: 'காந்தி நகர்', district: 'புதுக்கோட்டை' },
-  { date: '18.08.2026', day: 'Tuesday', reg: 'KA-319', mandram: 'Devanahalli', district: 'Karnataka' },
-  { date: '19.08.2026', day: 'Wednesday', reg: 'TES-24', mandram: 'கம்பம்', district: 'தேனி' },
-  { date: '20.08.2026', day: 'Thursday', reg: 'TMPTW-42', mandram: 'ரெட்டியார்பாளையம்', district: 'திருவண்ணாமலை' },
-  { date: '21.08.2026', day: 'Friday', reg: 'MDS-03', mandram: 'மகளிர்', district: 'மதுரை' },
-  { date: '22.08.2026', day: 'Saturday', reg: 'RNW-03', mandram: 'புது நகர்', district: 'இராமநாதபுரம்' },
-  { date: '23.08.2026', day: 'Sunday', reg: 'RPS-31', mandram: 'கனியனூர்', district: 'இராணிப்பேட்டை' },
-  { date: '24.08.2026', day: 'Monday', reg: 'PEC-11', mandram: 'மங்கலமேடு', district: 'பெரம்பலூர்' },
-  { date: '25.08.2026', day: 'Tuesday', reg: 'MDE-21', mandram: 'கீழையூர்', district: 'மதுரை' },
-  { date: '26.08.2026', day: 'Wednesday', reg: 'SGS-10', mandram: 'மீனாட்சி நகர்', district: 'சிவகங்கை' },
-  { date: '27.08.2026', day: 'Thursday', reg: 'SS-06', mandram: 'ஆவணி பௌர்ணமி விளக்கு பூசை - வாணியம்பாடி சக்திபீடம்', district: 'திருப்பத்தூர்' },
-  { date: '28.08.2026', day: 'Friday', reg: 'TJE-41', mandram: 'வடுகச்சேரி', district: 'தஞ்சாவூர்' },
-  { date: '29.08.2026', day: 'Saturday', reg: 'TES-06 & TES-09', mandram: 'உத்தமபாளையம்', district: 'தேனி' },
-  { date: '30.08.2026', day: 'Sunday', reg: 'DPW-184', mandram: 'மாங்கரை', district: 'தர்மபுரி' },
-  { date: '31.08.2026', day: 'Monday', reg: 'DPS', mandram: 'தர்மபுரி தெற்கு வட்ட மன்றங்கள்', district: 'தர்மபுரி' },
+  { date: '01.12.2026', day: 'Tuesday', reg: 'TMCG', mandram: 'செங்கம் வட்ட மன்றங்கள்', district: 'திருவண்ணாமலை' },
+  { date: '02.12.2026', day: 'Wednesday', reg: 'CU', mandram: 'Chittoor Urban District Mandrams', district: 'Chittoor Urban' },
+  { date: '03.12.2026', day: 'Thursday', reg: 'VP', mandram: 'விழுப்புரம் மாவட்ட மன்றங்கள்', district: 'விழுப்புரம்' },
+  { date: '04.12.2026', day: 'Friday', reg: 'KU', mandram: 'சங்கராபுரம்', district: 'கள்ளக்குறிச்சி' },
+  { date: '05.12.2026', day: 'Saturday', reg: 'AR', mandram: 'அரியலூர் மாவட்ட மன்றங்கள்', district: 'அரியலூர்' },
+  { date: '06.12.2026', day: 'Sunday', reg: 'TJW-06', mandram: 'பட்டுக்கோட்டை', district: 'தஞ்சாவூர்' },
+  { date: '07.12.2026', day: 'Monday', reg: 'KR', mandram: 'கரூர் மாவட்ட மன்றங்கள்', district: 'கரூர்' },
+  { date: '08.12.2026', day: 'Tuesday', reg: 'SS-41, SS-42, SS-43, SS-60', mandram: 'கார்த்திகை அமாவாசை - பண்ருட்டி, பெண்ணாடம், நெய்வேலி, சிதம்பரம் சக்திபீடங்கள், கடலூர் மாவட்டம்.', district: 'கடலூர்' },
+  { date: '09.12.2026', day: 'Wednesday', reg: 'MNA-08', mandram: 'கொரட்டூர்', district: 'வடசென்னை' },
+  { date: '10.12.2026', day: 'Thursday', reg: 'TTN-03', mandram: 'நாகலாபுரம்', district: 'தூத்துக்குடி' },
+  { date: '11.12.2026', day: 'Friday', reg: 'SLS-02', mandram: 'சங்ககிரி', district: 'சேலம்' },
+  { date: '12.12.2026', day: 'Saturday', reg: 'MCI-14', mandram: 'கோயம்பேடு', district: 'மத்திய சென்னை' },
+  { date: '13.12.2026', day: 'Sunday', reg: 'RPS-40', mandram: 'சொரையூர்', district: 'இராணிப்பேட்டை' },
+  { date: '14.12.2026', day: 'Monday', reg: 'EDW-09', mandram: 'துடுப்பதி', district: 'ஈரோடு' },
+  { date: '15.12.2026', day: 'Tuesday', reg: 'PE', mandram: 'பெரம்பலூர்', district: 'பெரம்பலூர்' },
+  { date: '16.12.2026', day: 'Wednesday', reg: 'KNBI, KNBII, KNBIII', mandram: 'கிருஷ்ணகிரி வடக்கு B1, B2, B3', district: 'கிருஷ்ணகிரி வடக்கு' },
+  { date: '17.12.2026', day: 'Thursday', reg: 'CBN-09', mandram: 'ஸ்டேட் பேங்க் காலனி', district: 'கோயம்புத்தூர்' },
+  { date: '18.12.2026', day: 'Friday', reg: 'TR', mandram: 'திருச்சி மாவட்ட மன்றங்கள்', district: 'திருச்சி' },
+  { date: '19.12.2026', day: 'Saturday', reg: 'KPS-25', mandram: 'தாமல்வார் தெரு', district: 'காஞ்சிபுரம்' },
+  { date: '20.12.2026', day: 'Sunday', reg: 'TKW-16', mandram: 'முத்துக்கிருஷ்ணாபுரம்', district: 'முத்துகிருஷ்ணாபுரம்' },
+  { date: '21.12.2026', day: 'Monday', reg: 'KS', mandram: 'கிருஷ்ணகிரி தெற்கு', district: 'கிருஷ்ணகிரி தெற்கு' },
+  { date: '22.12.2026', day: 'Tuesday', reg: 'TVS-39', mandram: 'வேப்பம்பட்டு', district: 'திருவள்ளூர்' },
+  { date: '23.12.2026', day: 'Wednesday', reg: 'SS-47, SS-48, SS-59', mandram: 'மார்கழி பௌர்ணமி - கிழக்கு பாண்டி ரோடு, நாராயணன் நகர், மரக்காணம் சக்திபீடங்கள், விழுப்புரம் மாவட்டம்.', district: 'விழுப்புரம்' },
+  { date: '24.12.2026', day: 'Thursday', reg: 'NKN-02', mandram: 'இராசிபுரம்', district: 'நாமக்கல்' },
+  { date: '25.12.2026', day: 'Friday', reg: 'MNA-01', mandram: 'அம்பத்தூர் பொது', district: 'வடசென்னை' },
+  { date: '26.12.2026', day: 'Saturday', reg: 'PDW-21', mandram: 'சண்முகா நகர்', district: 'புதுக்கோட்டை' },
+  { date: '27.12.2026', day: 'Sunday', reg: 'RNW-08', mandram: 'மேலக்கொடுமலூர்', district: 'இராமநாதபுரம்' },
+  { date: '28.12.2026', day: 'Monday', reg: 'TNN-09', mandram: 'கரிவலம்வந்தநல்லூர்', district: 'திருநெல்வேலி' },
+  { date: '29.12.2026', day: 'Tuesday', reg: 'TTW-07', mandram: 'புது கிராமம் கோவில்பட்டி', district: 'தூத்துக்குடி' },
+  { date: '30.12.2026', day: 'Wednesday', reg: 'TI', mandram: 'திருப்பத்தூர் மாவட்ட மன்றங்கள்', district: 'திருப்பத்தூர்' },
+  { date: '31.12.2026', day: 'Thursday', reg: 'KA', mandram: 'English New Year Celebrations Karnataka State Mandrams', district: 'Karnataka' },
 ];
 
 export default function SanctumSchedulePage() {
@@ -1168,12 +1168,12 @@ export default function SanctumSchedulePage() {
         >
           <div className="inline-flex items-center gap-2 bg-red-100 text-[#a7150b] px-4 py-1.5 rounded-full font-bold text-sm uppercase tracking-wider mb-4">
             <Calendar className="w-4 h-4" />
-            August 2026 Schedule
+            December 2026 Schedule
           </div>
           <h1 className="text-3xl md:text-4xl font-black text-[#1a1a1a] mb-2 font-tamil">
             கருவறைப் பணி (Sanctum Service)
           </h1>
-          <p className="text-gray-600">Detailed Schedule for August 01, 2026 - August 31, 2026</p>
+          <p className="text-gray-600">Detailed Schedule for December 01, 2026 - December 31, 2026</p>
         </motion.div>
 
         {/* Search */}

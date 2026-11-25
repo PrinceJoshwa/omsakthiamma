@@ -1,5 +1,50 @@
 [
   {
+    "id": "2026-11-20",
+    "title": "Melmaruvathur Train Timings",
+    "date": "2026-11-20",
+    "fileSize": "2.66 MB",
+    "type": "pdf",
+    "urls": ["/notices/Trains.pdf"],
+    "category": "general"
+  },
+  {
+    "id": "2026-11-17",
+    "title": "சுற்றறிக்கை",
+    "date": "2026-11-17",
+    "fileSize": "2.3 MB",
+    "type": "pdf",
+    "urls": ["/notices/IRUMUDITIMINGS.pdf"],
+    "category": "general"
+  },
+  {
+    "id": "2026-11-17",
+    "title": "தைப்பூச சக்தி மாலை இருமுடி விழா 2026-2027",
+    "date": "2026-11-17",
+    "fileSize": "2.3 MB",
+    "type": "pdf",
+    "urls": ["/notices/IRUMUDI2026-27.pdf"],
+    "category": "district"
+  },
+  {
+    "id": "2026-11-17",
+    "title": "முக்கிய அறிவிப்பு",
+    "date": "2026-11-17",
+    "fileSize": "110.2 KB",
+    "type": "image",
+    "urls": ["https://res.cloudinary.com/dvd7o5nph/image/upload/v1794900422/WhatsApp_Image_2026-11-16_at_4.17.28_PM_humlhn.jpg"],
+    "category": "district"
+  },
+  {
+    "id": "2026-10-08",
+    "title": "சுற்றறிக்கை",
+    "date": "2026-10-08",
+    "fileSize": "110.2 KB",
+    "type": "image",
+    "urls": ["https://res.cloudinary.com/dvd7o5nph/image/upload/v1791442074/WhatsApp_Image_2026-10-06_at_10.26.48_AM_gtyrk6.jpg"],
+    "category": "general"
+  },
+  {
     "id": "2026-10-03",
     "title": "நவராத்திரி விழா - 2026",
     "date": "2026-10-03",

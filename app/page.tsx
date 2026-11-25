@@ -34,6 +34,7 @@ import NoticeCarousel from '@/components/Notification';
 // import Julyevent from '@/components/july26event';
 import AnnadhanamBannerPage from '@/components/Navarathribanner';
 import LaksharchanaPage from '@/components/LaksharchanaBanner';
+import HighlightsGallery from '@/components/Highlightsgallery';
 
 
 export default function Home() {
@@ -45,9 +46,10 @@ export default function Home() {
       {/* <NoticeCarousel /> */}
       {/* <IrumudiSection /> */}
       {/* <Julyevent /> */}
-      <LaksharchanaPage />
+      {/* <LaksharchanaPage />
       <EventBanner /> 
-      <AnnadhanamBannerPage />
+      <AnnadhanamBannerPage /> */}
+      <HighlightsGallery />
       <DailyMessageSection />
       <FeaturedVideoSection />
 
