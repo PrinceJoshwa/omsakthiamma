@@ -1967,6 +1967,10 @@
     max-width: 210mm;
   }
 
+  .max-w-\[340px\] {
+    max-width: 340px;
+  }
+
   .max-w-\[500px\] {
     max-width: 500px;
   }
@@ -3506,16 +3510,6 @@
     background-color: var(--color-orange-100);
   }
 
-  .bg-orange-100\/40 {
-    background-color: #ffedd566;
-  }
-
-  @supports (color: color-mix(in lab, red, red)) {
-    .bg-orange-100\/40 {
-      background-color: color-mix(in oklab, var(--color-orange-100) 40%, transparent);
-    }
-  }
-
   .bg-orange-100\/50 {
     background-color: #ffedd580;
   }
@@ -4011,6 +4005,20 @@
 
   .from-orange-50 {
     --tw-gradient-from: var(--color-orange-50);
+    --tw-gradient-stops: var(--tw-gradient-via-stops, var(--tw-gradient-position), var(--tw-gradient-from) var(--tw-gradient-from-position), var(--tw-gradient-to) var(--tw-gradient-to-position));
+  }
+
+  .from-orange-50\/60 {
+    --tw-gradient-from: #fff7ed99;
+  }
+
+  @supports (color: color-mix(in lab, red, red)) {
+    .from-orange-50\/60 {
+      --tw-gradient-from: color-mix(in oklab, var(--color-orange-50) 60%, transparent);
+    }
+  }
+
+  .from-orange-50\/60 {
     --tw-gradient-stops: var(--tw-gradient-via-stops, var(--tw-gradient-position), var(--tw-gradient-from) var(--tw-gradient-from-position), var(--tw-gradient-to) var(--tw-gradient-to-position));
   }
 
@@ -7731,6 +7739,12 @@
   }
 
   @media (min-width: 40rem) {
+    .sm\:max-w-\[380px\] {
+      max-width: 380px;
+    }
+  }
+
+  @media (min-width: 40rem) {
     .sm\:max-w-lg {
       max-width: var(--container-lg);
     }
@@ -7828,8 +7842,20 @@
   }
 
   @media (min-width: 40rem) {
+    .sm\:p-3 {
+      padding: calc(var(--spacing) * 3);
+    }
+  }
+
+  @media (min-width: 40rem) {
     .sm\:p-6 {
       padding: calc(var(--spacing) * 6);
+    }
+  }
+
+  @media (min-width: 40rem) {
+    .sm\:p-8 {
+      padding: calc(var(--spacing) * 8);
     }
   }
 
@@ -7867,6 +7893,13 @@
     .sm\:text-2xl {
       font-size: var(--text-2xl);
       line-height: var(--tw-leading, var(--text-2xl--line-height));
+    }
+  }
+
+  @media (min-width: 40rem) {
+    .sm\:text-3xl {
+      font-size: var(--text-3xl);
+      line-height: var(--tw-leading, var(--text-3xl--line-height));
     }
   }
 

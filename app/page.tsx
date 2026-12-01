@@ -35,6 +35,8 @@ import NoticeCarousel from '@/components/Notification';
 import AnnadhanamBannerPage from '@/components/Navarathribanner';
 import LaksharchanaPage from '@/components/LaksharchanaBanner';
 import HighlightsGallery from '@/components/Highlightsgallery';
+import IrumudiVideoSection from '@/components/irumudivideo';
+import ArticlesSection from '@/components/ArticleSection';
 
 
 export default function Home() {
@@ -49,6 +51,8 @@ export default function Home() {
       {/* <LaksharchanaPage />
       <EventBanner /> 
       <AnnadhanamBannerPage /> */}
+      <ArticlesSection slug="amma-melmaruvathur" />
+      <IrumudiVideoSection />
       <HighlightsGallery />
       <DailyMessageSection />
       <FeaturedVideoSection />

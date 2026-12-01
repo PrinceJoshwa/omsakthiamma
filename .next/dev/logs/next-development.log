@@ -1,75 +1,176 @@
-[00:00:06.665] Server  LOG      ✓ Ready in 4.3s
-[00:00:11.772] Server  LOG      ○ Compiling / ...
-[00:00:20.451] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
-[00:00:22.356] Browser WARN    Image with src "https://res.cloudinary.com/dvd7o5nph/image/upload/v1778147038/hero1_i2rvap_v06m2b.webp" has "fill" but is missing "sizes" prop. Please add it to improve page performance. Read more: https://nextjs.org/docs/api-reference/next/image#sizes
-[00:00:22.356] Browser WARN    Image with src "https://res.cloudinary.com/dsj3kcbf4/image/upload/v1764939324/bangaru_rok3vv.jpg" has "fill" but is missing "sizes" prop. Please add it to improve page performance. Read more: https://nextjs.org/docs/api-reference/next/image#sizes
-[00:00:22.941] Server  LOG      ○ Compiling /_not-found/page ...
-[00:00:23.707] Browser WARN    Image with src "https://res.cloudinary.com/dvd7o5nph/image/upload/v1778147038/hero1_i2rvap_v06m2b.webp" has "fill" but is missing "sizes" prop. Please add it to improve page performance. Read more: https://nextjs.org/docs/api-reference/next/image#sizes
-[00:00:24.816] Browser WARN    Image with src "https://res.cloudinary.com/dsj3kcbf4/image/upload/v1764939324/bangaru_rok3vv.jpg" has "fill" but is missing "sizes" prop. Please add it to improve page performance. Read more: https://nextjs.org/docs/api-reference/next/image#sizes
-[00:00:24.991] Browser WARN    Image with src "https://res.cloudinary.com/dsj3kcbf4/image/upload/v1764939068/om4_pr5ffn.jpg" has "fill" but is missing "sizes" prop. Please add it to improve page performance. Read more: https://nextjs.org/docs/api-reference/next/image#sizes
-[00:00:26.556] Browser WARN    Image with src "https://res.cloudinary.com/dsj3kcbf4/image/upload/v1764939068/om4_pr5ffn.jpg" has "fill" but is missing "sizes" prop. Please add it to improve page performance. Read more: https://nextjs.org/docs/api-reference/next/image#sizes
-[00:00:33.701] Browser WARN    Image with src "https://res.cloudinary.com/dsj3kcbf4/image/upload/v1764939095/om5_ppv6nl.jpg" has "fill" but is missing "sizes" prop. Please add it to improve page performance. Read more: https://nextjs.org/docs/api-reference/next/image#sizes
-[00:00:33.701] Browser WARN    Image with src "https://res.cloudinary.com/dsj3kcbf4/image/upload/v1764939123/om3_f76xrf.jpg" has "fill" but is missing "sizes" prop. Please add it to improve page performance. Read more: https://nextjs.org/docs/api-reference/next/image#sizes
-[00:03:26.303] Server  LOG      ✓ Compiled in 191ms
-[00:03:27.090] Browser ERROR   uncaughtError: ReferenceError: HighlightsGallery is not defined
-[00:03:27.094] Browser ERROR   uncaughtError: ReferenceError: HighlightsGallery is not defined
-[00:03:31.278] Server  LOG      ✓ Compiled in 187ms
-[00:03:31.286] Server  WARN     ⚠ Fast Refresh had to perform a full reload due to a runtime error.
-[00:03:31.288] Server  WARN     ⚠ Fast Refresh had to perform a full reload due to a runtime error.
-[00:03:36.593] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
-[00:03:49.261] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
-[00:03:50.009] Server  ERROR    ⨯ "The requested resource isn't a valid image for" "/train-schedule-1.jpeg" "received" null
-[00:03:50.378] Server  ERROR    ⨯ "The requested resource isn't a valid image for" "/train-schedule-2.jpeg" "received" null
-[00:03:50.383] Server  ERROR    ⨯ "The requested resource isn't a valid image for" "/other-image.jpeg" "received" null
-[00:03:50.795] Browser WARN    Image with src "/train-schedule-1.jpeg" has "fill" but is missing "sizes" prop. Please add it to improve page performance. Read more: https://nextjs.org/docs/api-reference/next/image#sizes
-[00:03:50.795] Browser WARN    Image with src "/train-schedule-2.jpeg" has "fill" but is missing "sizes" prop. Please add it to improve page performance. Read more: https://nextjs.org/docs/api-reference/next/image#sizes
-[00:03:50.795] Browser WARN    Image with src "/other-image.jpeg" has "fill" but is missing "sizes" prop. Please add it to improve page performance. Read more: https://nextjs.org/docs/api-reference/next/image#sizes
-[00:03:50.795] Browser WARN    Image with src "https://res.cloudinary.com/dvd7o5nph/image/upload/v1778147038/hero1_i2rvap_v06m2b.webp" has "fill" but is missing "sizes" prop. Please add it to improve page performance. Read more: https://nextjs.org/docs/api-reference/next/image#sizes
-[00:03:52.805] Browser WARN    Image with src "https://res.cloudinary.com/dsj3kcbf4/image/upload/v1764939068/om4_pr5ffn.jpg" has "fill" but is missing "sizes" prop. Please add it to improve page performance. Read more: https://nextjs.org/docs/api-reference/next/image#sizes
-[00:04:09.175] Browser WARN    Image with src "https://res.cloudinary.com/dsj3kcbf4/image/upload/v1764939324/bangaru_rok3vv.jpg" has "fill" but is missing "sizes" prop. Please add it to improve page performance. Read more: https://nextjs.org/docs/api-reference/next/image#sizes
-[00:10:08.279] Server  LOG      ✓ Compiled in 230ms
-[00:10:11.075] Browser WARN    Image with src "https://res.cloudinary.com/dvd7o5nph/image/upload/v1795589376/WhatsApp_Image_2026-11-23_at_6.16.27_PM_1_ke05fw.jpg" has "fill" but is missing "sizes" prop. Please add it to improve page performance. Read more: https://nextjs.org/docs/api-reference/next/image#sizes
-[00:10:23.267] Server  LOG      ✓ Compiled in 164ms
-[00:10:28.134] Browser WARN    Image with src "https://res.cloudinary.com/dvd7o5nph/image/upload/v1795589376/WhatsApp_Image_2026-11-23_at_6.16.27_PM_yfnj85.jpg" has "fill" but is missing "sizes" prop. Please add it to improve page performance. Read more: https://nextjs.org/docs/api-reference/next/image#sizes
-[00:10:54.882] Server  LOG      ✓ Compiled in 167ms
-[00:10:58.071] Browser WARN    Image with src "https://res.cloudinary.com/dvd7o5nph/image/upload/v1795589375/WhatsApp_Image_2026-11-23_at_6.16.28_PM_y42ucw.jpg" has "fill" but is missing "sizes" prop. Please add it to improve page performance. Read more: https://nextjs.org/docs/api-reference/next/image#sizes
-[00:12:55.788] Server  LOG      ✓ Compiled in 519ms
-[00:12:59.189] Browser WARN    Image with src "https://res.cloudinary.com/dvd7o5nph/image/upload/v1778147038/hero1_i2rvap_v06m2b.webp" has "fill" but is missing "sizes" prop. Please add it to improve page performance. Read more: https://nextjs.org/docs/api-reference/next/image#sizes
-[00:13:00.074] Browser WARN    Image with src "https://res.cloudinary.com/dsj3kcbf4/image/upload/v1764939324/bangaru_rok3vv.jpg" has "fill" but is missing "sizes" prop. Please add it to improve page performance. Read more: https://nextjs.org/docs/api-reference/next/image#sizes
-[00:13:00.074] Browser WARN    Image with src "https://res.cloudinary.com/dsj3kcbf4/image/upload/v1764939123/om3_f76xrf.jpg" has "fill" but is missing "sizes" prop. Please add it to improve page performance. Read more: https://nextjs.org/docs/api-reference/next/image#sizes
-[00:13:00.074] Browser WARN    Image with src "https://res.cloudinary.com/dsj3kcbf4/image/upload/v1764939068/om4_pr5ffn.jpg" has "fill" but is missing "sizes" prop. Please add it to improve page performance. Read more: https://nextjs.org/docs/api-reference/next/image#sizes
-[00:13:00.074] Browser WARN    Image with src "https://res.cloudinary.com/dsj3kcbf4/image/upload/v1764939095/om5_ppv6nl.jpg" has "fill" but is missing "sizes" prop. Please add it to improve page performance. Read more: https://nextjs.org/docs/api-reference/next/image#sizes
-[00:13:23.232] Server  LOG      ✓ Compiled in 179ms
-[00:13:48.416] Server  LOG      ✓ Compiled in 152ms
-[00:15:16.259] Server  LOG      ✓ Compiled in 330ms
-[00:15:34.527] Server  LOG      ✓ Compiled in 138ms
-[00:15:55.211] Server  LOG      ✓ Compiled in 174ms
-[00:16:47.215] Server  LOG      ✓ Compiled in 166ms
-[00:16:49.849] Server  LOG      ✓ Compiled in 170ms
-[00:16:51.183] Server  LOG      ✓ Compiled in 172ms
-[00:18:16.581] Server  LOG      ✓ Compiled in 143ms
-[00:18:19.087] Server  LOG      ✓ Compiled in 140ms
-[00:18:20.507] Server  LOG      ✓ Compiled in 132ms
-[00:18:25.165] Server  LOG      ✓ Compiled in 122ms
-[00:18:47.515] Server  LOG      ✓ Compiled in 150ms
-[00:18:50.004] Server  LOG      ✓ Compiled in 120ms
-[00:18:53.750] Server  LOG      ✓ Compiled in 127ms
-[00:19:01.808] Server  LOG      ✓ Compiled in 142ms
-[00:19:06.006] Server  LOG      ✓ Compiled in 162ms
-[00:23:01.976] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
-[00:23:46.002] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
-[00:23:59.492] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
-[00:24:18.897] Browser WARN    Detected `scroll-behavior: smooth` on the `<html>` element. To disable smooth scrolling during route transitions, add `data-scroll-behavior="smooth"` to your <html> element. Learn more: https://nextjs.org/docs/messages/missing-data-scroll-behavior
-[00:24:18.897] Browser ERROR   Encountered two children with the same key, `%s`. Keys should be unique so that components maintain their identity across updates. Non-unique keys may cause children to be duplicated and/or omitted — the behavior is unsupported and could change in a future version. 2026-07-25
-[00:24:18.897] Browser ERROR   Encountered two children with the same key, `%s`. Keys should be unique so that components maintain their identity across updates. Non-unique keys may cause children to be duplicated and/or omitted — the behavior is unsupported and could change in a future version. 2026-02-24-1
-[00:24:18.897] Browser ERROR   Encountered two children with the same key, `%s`. Keys should be unique so that components maintain their identity across updates. Non-unique keys may cause children to be duplicated and/or omitted — the behavior is unsupported and could change in a future version. 2026-07-25
-[00:24:18.897] Browser ERROR   Encountered two children with the same key, `%s`. Keys should be unique so that components maintain their identity across updates. Non-unique keys may cause children to be duplicated and/or omitted — the behavior is unsupported and could change in a future version. 2026-02-24-1
-[00:34:18.287] Server  LOG      ✓ Compiled in 133ms
-[00:34:54.178] Server  LOG      ✓ Compiled in 124ms
-[00:34:55.753] Server  LOG      ✓ Compiled in 175ms
-[00:34:59.745] Server  LOG      ✓ Compiled in 160ms
-[00:36:41.376] Browser WARN    Image with src "https://res.cloudinary.com/dvd7o5nph/image/upload/v1778147038/hero1_i2rvap_v06m2b.webp" has "fill" but is missing "sizes" prop. Please add it to improve page performance. Read more: https://nextjs.org/docs/api-reference/next/image#sizes
-[00:36:43.435] Browser WARN    Image with src "https://res.cloudinary.com/dsj3kcbf4/image/upload/v1764939068/om4_pr5ffn.jpg" has "fill" but is missing "sizes" prop. Please add it to improve page performance. Read more: https://nextjs.org/docs/api-reference/next/image#sizes
-[00:36:45.691] Browser WARN    Image with src "https://res.cloudinary.com/dsj3kcbf4/image/upload/v1764939324/bangaru_rok3vv.jpg" has "fill" but is missing "sizes" prop. Please add it to improve page performance. Read more: https://nextjs.org/docs/api-reference/next/image#sizes
-[00:36:56.240] Browser WARN    Image with src "https://res.cloudinary.com/dsj3kcbf4/image/upload/v1764939123/om3_f76xrf.jpg" has "fill" but is missing "sizes" prop. Please add it to improve page performance. Read more: https://nextjs.org/docs/api-reference/next/image#sizes
-[00:36:56.241] Browser WARN    Image with src "https://res.cloudinary.com/dsj3kcbf4/image/upload/v1764939095/om5_ppv6nl.jpg" has "fill" but is missing "sizes" prop. Please add it to improve page performance. Read more: https://nextjs.org/docs/api-reference/next/image#sizes
+[00:00:07.119] Server  LOG      ✓ Ready in 4.9s
+[00:00:10.231] Server  LOG      ○ Compiling / ...
+[00:00:15.641] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:00:16.180] Browser WARN    Image with src "https://res.cloudinary.com/dvd7o5nph/image/upload/v1778147038/hero1_i2rvap_v06m2b.webp" has "fill" but is missing "sizes" prop. Please add it to improve page performance. Read more: https://nextjs.org/docs/api-reference/next/image#sizes
+[00:00:18.208] Browser WARN    Image with src "https://res.cloudinary.com/dsj3kcbf4/image/upload/v1764939068/om4_pr5ffn.jpg" has "fill" but is missing "sizes" prop. Please add it to improve page performance. Read more: https://nextjs.org/docs/api-reference/next/image#sizes
+[00:00:44.271] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:00:45.111] Browser WARN    Image with src "https://res.cloudinary.com/dvd7o5nph/image/upload/v1778147038/hero1_i2rvap_v06m2b.webp" has "fill" but is missing "sizes" prop. Please add it to improve page performance. Read more: https://nextjs.org/docs/api-reference/next/image#sizes
+[00:00:47.335] Browser WARN    Image with src "https://res.cloudinary.com/dsj3kcbf4/image/upload/v1764939068/om4_pr5ffn.jpg" has "fill" but is missing "sizes" prop. Please add it to improve page performance. Read more: https://nextjs.org/docs/api-reference/next/image#sizes
+[00:00:54.789] Browser WARN    Image with src "https://res.cloudinary.com/dsj3kcbf4/image/upload/v1764939324/bangaru_rok3vv.jpg" has "fill" but is missing "sizes" prop. Please add it to improve page performance. Read more: https://nextjs.org/docs/api-reference/next/image#sizes
+[00:04:42.374] Server  LOG      ✓ Compiled in 332ms
+[00:04:44.019] Browser WARN    Image with src "/navaratri.jpeg" has "fill" but is missing "sizes" prop. Please add it to improve page performance. Read more: https://nextjs.org/docs/api-reference/next/image#sizes
+[00:04:45.454] Browser WARN    Image with src "/navaratri.jpeg" has "fill" but is missing "sizes" prop. Please add it to improve page performance. Read more: https://nextjs.org/docs/api-reference/next/image#sizes
+[00:11:35.317] Server  LOG      ✓ Compiled in 251ms
+[00:11:42.934] Server  LOG      ✓ Compiled in 138ms
+[00:11:44.943] Server  LOG      ✓ Compiled in 175ms
+[00:11:49.173] Server  LOG      ✓ Compiled in 214ms
+[00:11:49.455] Browser ERROR   ./app/page.tsx:53:27
+Parsing ecmascript source code failed
+  51 |       <AnnadhanamBannerPage /> */}
+  52 |       <
+> 53 |       <HighlightsGallery />
+     |                           ^
+  54 |       <DailyMessageSection />
+  55 |       <FeaturedVideoSection />
+  56 |
+
+Expression expected
+
+Import traces:
+  Client Component Browser:
+    ./app/page.tsx [Client Component Browser]
+    ./app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./app/page.tsx [Client Component SSR]
+    ./app/page.tsx [Server Component]
+[00:11:49.459] Browser ERROR   ./app/page.tsx:53:27
+Parsing ecmascript source code failed
+  51 |       <AnnadhanamBannerPage /> */}
+  52 |       <
+> 53 |       <HighlightsGallery />
+     |                           ^
+  54 |       <DailyMessageSection />
+  55 |       <FeaturedVideoSection />
+  56 |
+
+Expression expected
+
+Import traces:
+  Client Component Browser:
+    ./app/page.tsx [Client Component Browser]
+    ./app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./app/page.tsx [Client Component SSR]
+    ./app/page.tsx [Server Component]
+[00:11:52.457] Browser ERROR   ./app/page.tsx:53:27
+Parsing ecmascript source code failed
+  51 |       <AnnadhanamBannerPage /> */}
+  52 |       <IrumudiVideoSection
+> 53 |       <HighlightsGallery />
+     |                           ^
+  54 |       <DailyMessageSection />
+  55 |       <FeaturedVideoSection />
+  56 |
+
+Expression expected
+
+Import traces:
+  Client Component Browser:
+    ./app/page.tsx [Client Component Browser]
+    ./app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./app/page.tsx [Client Component SSR]
+    ./app/page.tsx [Server Component]
+[00:11:52.457] Browser ERROR   ./app/page.tsx:53:27
+Parsing ecmascript source code failed
+  51 |       <AnnadhanamBannerPage /> */}
+  52 |       <IrumudiVideoSection
+> 53 |       <HighlightsGallery />
+     |                           ^
+  54 |       <DailyMessageSection />
+  55 |       <FeaturedVideoSection />
+  56 |
+
+Expression expected
+
+Import traces:
+  Client Component Browser:
+    ./app/page.tsx [Client Component Browser]
+    ./app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./app/page.tsx [Client Component SSR]
+    ./app/page.tsx [Server Component]
+[00:11:53.449] Browser ERROR   uncaughtError: ReferenceError: IrumudiVideoSection is not defined
+[00:11:53.450] Browser ERROR   uncaughtError: ReferenceError: IrumudiVideoSection is not defined
+[00:11:57.345] Server  WARN     ⚠ Fast Refresh had to perform a full reload due to a runtime error.
+[00:11:57.348] Server  WARN     ⚠ Fast Refresh had to perform a full reload due to a runtime error.
+[00:11:57.368] Server  LOG      ✓ Compiled in 206ms
+[00:11:59.038] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:12:00.587] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:12:01.454] Browser WARN    Image with src "https://res.cloudinary.com/dvd7o5nph/image/upload/v1778147038/hero1_i2rvap_v06m2b.webp" has "fill" but is missing "sizes" prop. Please add it to improve page performance. Read more: https://nextjs.org/docs/api-reference/next/image#sizes
+[00:12:01.454] Browser WARN    Image with src "https://res.cloudinary.com/dsj3kcbf4/image/upload/v1764939068/om4_pr5ffn.jpg" has "fill" but is missing "sizes" prop. Please add it to improve page performance. Read more: https://nextjs.org/docs/api-reference/next/image#sizes
+[00:12:35.714] Browser WARN    Image with src "https://res.cloudinary.com/dvd7o5nph/image/upload/v1778147038/hero1_i2rvap_v06m2b.webp" has "fill" but is missing "sizes" prop. Please add it to improve page performance. Read more: https://nextjs.org/docs/api-reference/next/image#sizes
+[00:12:35.714] Browser WARN    Image with src "https://res.cloudinary.com/dsj3kcbf4/image/upload/v1764939324/bangaru_rok3vv.jpg" has "fill" but is missing "sizes" prop. Please add it to improve page performance. Read more: https://nextjs.org/docs/api-reference/next/image#sizes
+[00:12:35.714] Browser WARN    Image with src "https://res.cloudinary.com/dsj3kcbf4/image/upload/v1764939068/om4_pr5ffn.jpg" has "fill" but is missing "sizes" prop. Please add it to improve page performance. Read more: https://nextjs.org/docs/api-reference/next/image#sizes
+[00:12:36.483] Browser WARN    Image with src "https://res.cloudinary.com/dsj3kcbf4/image/upload/v1764939068/om4_pr5ffn.jpg" was detected as the Largest Contentful Paint (LCP). Please add the `loading="eager"` property if this image is above the fold.
+Read more: https://nextjs.org/docs/app/api-reference/components/image#loading
+[00:53:34.607] Server  LOG      ✓ Compiled in 179ms
+[00:53:45.614] Server  LOG      ✓ Compiled in 272ms
+[00:54:24.607] Server  LOG      ✓ Compiled in 137ms
+[00:54:25.449] Browser ERROR   uncaughtError: ReferenceError: ArticlesSection is not defined
+[00:54:35.308] Server  LOG      ✓ Compiled in 176ms
+[00:54:35.446] Browser ERROR   ./app/page.tsx:42:1
+Parsing ecmascript source code failed
+  40 |
+  41 |
+> 42 | export default function Home() {
+     | ^^^^^^
+  43 |   return (
+  44 |     <main className="bg-white overflow-x-hidden">
+  45 |       <EventPopup />
+
+Expected 'from', got 'export'
+
+Import traces:
+  Client Component Browser:
+    ./app/page.tsx [Client Component Browser]
+    ./app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./app/page.tsx [Client Component SSR]
+    ./app/page.tsx [Server Component]
+[00:54:37.303] Server  WARN     ⚠ Fast Refresh had to perform a full reload due to a runtime error.
+[00:54:37.718] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:54:39.662] Browser WARN    Image with src "https://res.cloudinary.com/dvd7o5nph/image/upload/v1778147038/hero1_i2rvap_v06m2b.webp" has "fill" but is missing "sizes" prop. Please add it to improve page performance. Read more: https://nextjs.org/docs/api-reference/next/image#sizes
+[00:54:39.662] Browser WARN    Image with src "https://res.cloudinary.com/dsj3kcbf4/image/upload/v1764939068/om4_pr5ffn.jpg" has "fill" but is missing "sizes" prop. Please add it to improve page performance. Read more: https://nextjs.org/docs/api-reference/next/image#sizes
+[00:54:46.915] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:54:48.457] Browser WARN    Image with src "https://res.cloudinary.com/dvd7o5nph/image/upload/v1778147038/hero1_i2rvap_v06m2b.webp" has "fill" but is missing "sizes" prop. Please add it to improve page performance. Read more: https://nextjs.org/docs/api-reference/next/image#sizes
+[00:54:48.457] Browser WARN    Image with src "https://res.cloudinary.com/dsj3kcbf4/image/upload/v1764939324/bangaru_rok3vv.jpg" has "fill" but is missing "sizes" prop. Please add it to improve page performance. Read more: https://nextjs.org/docs/api-reference/next/image#sizes
+[00:54:48.457] Browser WARN    Image with src "https://res.cloudinary.com/dsj3kcbf4/image/upload/v1764939068/om4_pr5ffn.jpg" has "fill" but is missing "sizes" prop. Please add it to improve page performance. Read more: https://nextjs.org/docs/api-reference/next/image#sizes
+[00:55:43.477] Server  LOG      ✓ Compiled in 152ms
+[01:14:41.602] Server  LOG      ✓ Compiled in 174ms
+[01:16:02.714] Browser WARN    Image with src "https://res.cloudinary.com/dsj3kcbf4/image/upload/v1764939068/om4_pr5ffn.jpg" was detected as the Largest Contentful Paint (LCP). Please add the `loading="eager"` property if this image is above the fold.
+Read more: https://nextjs.org/docs/app/api-reference/components/image#loading
+[01:17:05.120] Browser WARN    Detected `scroll-behavior: smooth` on the `<html>` element. To disable smooth scrolling during route transitions, add `data-scroll-behavior="smooth"` to your <html> element. Learn more: https://nextjs.org/docs/messages/missing-data-scroll-behavior
+[01:21:13.644] Server  LOG      ✓ Compiled in 142ms
+[01:21:27.370] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[01:21:28.081] Browser WARN    Image with src "https://res.cloudinary.com/dvd7o5nph/image/upload/v1778147038/hero1_i2rvap_v06m2b.webp" has "fill" but is missing "sizes" prop. Please add it to improve page performance. Read more: https://nextjs.org/docs/api-reference/next/image#sizes
+[01:21:28.081] Browser WARN    Image with src "https://res.cloudinary.com/dsj3kcbf4/image/upload/v1764939324/bangaru_rok3vv.jpg" has "fill" but is missing "sizes" prop. Please add it to improve page performance. Read more: https://nextjs.org/docs/api-reference/next/image#sizes
+[01:21:28.081] Browser WARN    Image with src "https://res.cloudinary.com/dsj3kcbf4/image/upload/v1764939068/om4_pr5ffn.jpg" has "fill" but is missing "sizes" prop. Please add it to improve page performance. Read more: https://nextjs.org/docs/api-reference/next/image#sizes
+[02:10:39.058] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[02:10:39.712] Browser WARN    Image with src "https://res.cloudinary.com/dvd7o5nph/image/upload/v1778147038/hero1_i2rvap_v06m2b.webp" has "fill" but is missing "sizes" prop. Please add it to improve page performance. Read more: https://nextjs.org/docs/api-reference/next/image#sizes
+[02:10:39.712] Browser WARN    Image with src "https://res.cloudinary.com/dsj3kcbf4/image/upload/v1764939324/bangaru_rok3vv.jpg" has "fill" but is missing "sizes" prop. Please add it to improve page performance. Read more: https://nextjs.org/docs/api-reference/next/image#sizes
+[02:10:39.712] Browser WARN    Image with src "https://res.cloudinary.com/dsj3kcbf4/image/upload/v1764939068/om4_pr5ffn.jpg" has "fill" but is missing "sizes" prop. Please add it to improve page performance. Read more: https://nextjs.org/docs/api-reference/next/image#sizes
+[02:10:40.237] Browser WARN    Image with src "https://res.cloudinary.com/dvd7o5nph/image/upload/v1795589376/WhatsApp_Image_2026-11-23_at_6.16.27_PM_1_ke05fw.jpg" was detected as the Largest Contentful Paint (LCP). Please add the `loading="eager"` property if this image is above the fold.
+Read more: https://nextjs.org/docs/app/api-reference/components/image#loading
+[03:27:07.312] Server  LOG      ✓ Compiled in 231ms
+[03:27:46.939] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[03:27:47.652] Browser WARN    Image with src "https://res.cloudinary.com/dvd7o5nph/image/upload/v1778147038/hero1_i2rvap_v06m2b.webp" has "fill" but is missing "sizes" prop. Please add it to improve page performance. Read more: https://nextjs.org/docs/api-reference/next/image#sizes
+[03:27:47.652] Browser WARN    Image with src "https://res.cloudinary.com/dsj3kcbf4/image/upload/v1764939324/bangaru_rok3vv.jpg" has "fill" but is missing "sizes" prop. Please add it to improve page performance. Read more: https://nextjs.org/docs/api-reference/next/image#sizes
+[03:27:47.652] Browser WARN    Image with src "https://res.cloudinary.com/dsj3kcbf4/image/upload/v1764939068/om4_pr5ffn.jpg" has "fill" but is missing "sizes" prop. Please add it to improve page performance. Read more: https://nextjs.org/docs/api-reference/next/image#sizes
+[03:27:55.913] Browser WARN    Detected `scroll-behavior: smooth` on the `<html>` element. To disable smooth scrolling during route transitions, add `data-scroll-behavior="smooth"` to your <html> element. Learn more: https://nextjs.org/docs/messages/missing-data-scroll-behavior
+[03:33:19.582] Server  LOG      ✓ Compiled in 172ms
+[03:47:52.415] Server  LOG      ✓ Compiled in 166ms
+[03:48:02.018] Server  LOG      ✓ Compiled in 180ms
+[03:49:05.865] Server  LOG      ✓ Compiled in 155ms
+[03:53:28.339] Server  LOG      ✓ Compiled in 166ms
+[03:53:42.365] Server  LOG      ✓ Compiled in 177ms
+[04:11:01.203] Server  LOG      ○ Compiling /notices/notification ...
+[04:11:02.048] Browser ERROR   Encountered two children with the same key, `%s`. Keys should be unique so that components maintain their identity across updates. Non-unique keys may cause children to be duplicated and/or omitted — the behavior is unsupported and could change in a future version. 2026-07-25
+[04:11:02.048] Browser ERROR   Encountered two children with the same key, `%s`. Keys should be unique so that components maintain their identity across updates. Non-unique keys may cause children to be duplicated and/or omitted — the behavior is unsupported and could change in a future version. 2026-02-24-1
+[04:11:02.048] Browser ERROR   Encountered two children with the same key, `%s`. Keys should be unique so that components maintain their identity across updates. Non-unique keys may cause children to be duplicated and/or omitted — the behavior is unsupported and could change in a future version. 2026-07-25
+[04:11:02.048] Browser ERROR   Encountered two children with the same key, `%s`. Keys should be unique so that components maintain their identity across updates. Non-unique keys may cause children to be duplicated and/or omitted — the behavior is unsupported and could change in a future version. 2026-02-24-1
