@@ -37,6 +37,8 @@ import LaksharchanaPage from '@/components/LaksharchanaBanner';
 import HighlightsGallery from '@/components/Highlightsgallery';
 import IrumudiVideoSection from '@/components/irumudivideo';
 import ArticlesSection from '@/components/ArticleSection';
+import ArulvakkuBannerSection from '@/components/ArulvakkuBannerSection';
+import IrumudiBookingVideosSection from '@/components/IrumudiBookingVideosSection';
 
 
 export default function Home() {
@@ -51,6 +53,8 @@ export default function Home() {
       {/* <LaksharchanaPage />
       <EventBanner /> 
       <AnnadhanamBannerPage /> */}
+      <ArulvakkuBannerSection />
+      <IrumudiBookingVideosSection />
       <ArticlesSection slug="amma-melmaruvathur" />
       <IrumudiVideoSection />
       <HighlightsGallery />
