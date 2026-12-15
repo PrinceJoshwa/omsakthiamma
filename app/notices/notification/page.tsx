@@ -738,7 +738,7 @@ const SIDEBAR_ITEMS = [
     href: '/notices/sanctum-schedule' 
   },
   { 
-    label: 'District-wise Timings', 
+    label: 'District-wise Timings(Irumudi Timings)', 
     type: 'link', 
     href: '/notices/district-timings' 
   }

@@ -32,72 +32,67 @@ interface EventItem {
 const allEvents: EventItem[] = [
   //DECEMBER
   { date: "19-12-2025", day: "Friday", title: "Ammavasai Velvi", tamilTitle: "அமாவாசை வேள்வி", type: "Ammavasai" },
+
   // JANUARY
-  { date: "01-01-2026", day: "Thursday", title: "English New Year", tamilTitle: "ஆங்கில வருடப்பிறப்பு", type: "holiday" },
-  { date: "03-01-2026", day: "Saturday", title: "Pournami Pooja", tamilTitle: "பௌர்ணமி பூஜை", type: "pournami" },
-  { date: "15-01-2026", day: "Thursday", title: "Thai Pongal", tamilTitle: "தைப்பொங்கல்", type: "festival" },
-  { date: "16-01-2026", day: "Friday", title: "Thiruvalluvar Day", tamilTitle: "திருவள்ளுவர் தினம்", type: "holiday" },
-  { date: "17-01-2026", day: "Saturday", title: "Uzhavar Thirunal", tamilTitle: "உழவர் திருநாள்", type: "holiday" },
-  { date: "18-01-2026", day: "Sunday", title: "Ammavasai Velvi", tamilTitle: "அமாவாசை வேள்வி", type: "Ammavasai" },
-  { date: "26-01-2026", day: "Monday", title: "Republic Day", tamilTitle: "இந்திய குடியரசுதினம்", type: "holiday" },
-  { date: "31-01-2026", day: "Saturday", title: "Thaipoosa Jyothi Peruvizha", tamilTitle: "தைப்பூசஜோதி பெருவிழா", type: "festival" },
+  { date: "01-01-2027", day: "Friday", title: "English New Year", tamilTitle: "ஆங்கில வருடப்பிறப்பு", type: "holiday" },
+  { date: "07-01-2027", day: "Thursday", title: "Ammavasai Velvi", tamilTitle: "அமாவாசை - வேள்வி", type: "Ammavasai" },
+  { date: "15-01-2027", day: "Friday", title: "Thai Pongal", tamilTitle: "தைப்பொங்கல்", type: "festival" },
+  { date: "21-01-2027", day: "Thursday", title: "Thaipoosa Jyothi Peruvizha", tamilTitle: "சித்தர்பீடத்தில் தைப்பூச ஜோதிபெருவிழா", type: "festival" },
+  { date: "22-01-2027", day: "Friday", title: "Thaipoosa Jyothi Peruvizha", tamilTitle: "சித்தர்பீடத்தில் தைப்பூச ஜோதிபெருவிழா", type: "festival" },
 
   // FEBRUARY
-  { date: "17-02-2026", day: "Tuesday", title: "Ammavasai Velvi", tamilTitle: "அமாவாசை வேள்வி", type: "Ammavasai" },
+  { date: "06-02-2027", day: "Saturday", title: "Ammavasai Velvi", tamilTitle: "அமாவாசை - வேள்வி", type: "Ammavasai" },
+  { date: "20-02-2027", day: "Saturday", title: "Pournami Pooja", tamilTitle: "பௌர்ணமி - ஓம்சக்தி விளக்கு பூஜை", type: "pournami" },
 
   // MARCH
-  { date: "03-03-2026", day: "Tuesday", title: "Amma's 86th Birthday", tamilTitle: "86வது அவதார திருநாள்", type: "festival" },
-  { date: "18-03-2026", day: "Wednesday", title: "Ammavasai Velvi", tamilTitle: "அமாவாசை வேள்வி", type: "Ammavasai" },
-  { date: "19-03-2026", day: "Thursday", title: "Telugu New Year", tamilTitle: "தெலுங்கு வருடப்பிறப்பு", type: "festival" },
-  { date: "21-03-2026", day: "Saturday", title: "Ramzan", tamilTitle: "ரம்ஜான்", type: "holiday" },
+  { date: "03-03-2027", day: "Wednesday", title: "Amma's 87th Birthday", tamilTitle: "அம்மா அருள்மிகு பங்காரு சித்தர் அவர்களின் 87வது அவதாரதிருநாள்", type: "festival" },
+  { date: "08-03-2027", day: "Monday", title: "Ammavasai Velvi", tamilTitle: "அமாவாசை - வேள்வி", type: "Ammavasai" },
+  { date: "22-03-2027", day: "Monday", title: "Pournami Pooja", tamilTitle: "பௌர்ணமி - ஓம்சக்தி விளக்கு பூஜை", type: "pournami" },
 
   // APRIL
-  { date: "01-04-2026", day: "Wednesday", title: "Pournami Pooja", tamilTitle: "பௌர்ணமி பூஜை", type: "pournami" },
-  { date: "14-04-2026", day: "Tuesday", title: "Tamil New Year", tamilTitle: "தமிழ் வருடப்பிறப்பு", type: "festival" },
-  { date: "17-04-2026", day: "Friday", title: "Ammavasai Velvi", tamilTitle: "அமாவாசை வேள்வி", type: "Ammavasai" },
-  { date: "30-04-2026", day: "Thursday", title: "Chitra Pournami Velvi", tamilTitle: "சித்திரை பௌர்ணமி வேள்வி", type: "festival" },
+  { date: "06-04-2027", day: "Tuesday", title: "Ammavasai Velvi", tamilTitle: "அமாவாசை - வேள்வி", type: "Ammavasai" },
+  { date: "07-04-2027", day: "Wednesday", title: "Telugu New Year", tamilTitle: "தெலுங்கு வருடப்பிறப்பு", type: "festival" },
+  { date: "14-04-2027", day: "Wednesday", title: "Tamil New Year", tamilTitle: "தமிழ் வருடப்பிறப்பு", type: "festival" },
+  { date: "19-04-2027", day: "Monday", title: "Chitra Pournami Velvi Peruvizha", tamilTitle: "சித்திரை பௌர்ணமி வேள்வி பெருவிழா", type: "festival" },
+  { date: "20-04-2027", day: "Tuesday", title: "Chitra Pournami Velvi Peruvizha", tamilTitle: "சித்திரை பௌர்ணமி வேள்வி பெருவிழா", type: "festival" },
 
   // MAY
-  { date: "01-05-2026", day: "Friday", title: "Labour Day", tamilTitle: "தொழிலாளர் தினம்", type: "holiday" },
-  { date: "16-05-2026", day: "Saturday", title: "Ammavasai Velvi", tamilTitle: "அமாவாசை வேள்வி", type: "Ammavasai" },
-  { date: "31-05-2026", day: "Sunday", title: "Pournami Pooja", tamilTitle: "பௌர்ணமி பூஜை", type: "pournami" },
+  { date: "06-05-2027", day: "Thursday", title: "Ammavasai Velvi", tamilTitle: "அமாவாசை - வேள்வி", type: "Ammavasai" },
+  { date: "20-05-2027", day: "Thursday", title: "Pournami Pooja", tamilTitle: "பௌர்ணமி - ஓம்சக்தி விளக்கு பூஜை", type: "pournami" },
 
   // JUNE
-  { date: "14-06-2026", day: "Sunday", title: "Ammavasai Velvi", tamilTitle: "அமாவாசை வேள்வி", type: "Ammavasai" },
-  { date: "29-06-2026", day: "Monday", title: "Pournami Pooja", tamilTitle: "பௌர்ணமி பூஜை", type: "pournami" },
+  { date: "04-06-2027", day: "Friday", title: "Ammavasai Velvi", tamilTitle: "அமாவாசை - வேள்வி", type: "Ammavasai" },
+  { date: "18-06-2027", day: "Friday", title: "Pournami Pooja", tamilTitle: "பௌர்ணமி - ஓம்சக்தி விளக்கு பூஜை", type: "pournami" },
 
   // JULY
-  { date: "14-07-2026", day: "Tuesday", title: "Ammavasai Velvi", tamilTitle: "அமாவாசை வேள்வி", type: "Ammavasai" },
-  { date: "29-07-2026", day: "Wednesday", title: "Pournami Pooja", tamilTitle: "பௌர்ணமி பூஜை", type: "pournami" },
+  { date: "03-07-2027", day: "Saturday", title: "Ammavasai Velvi", tamilTitle: "அமாவாசை - வேள்வி", type: "Ammavasai" },
+  { date: "18-07-2027", day: "Sunday", title: "Pournami Pooja", tamilTitle: "பௌர்ணமி - ஓம்சக்தி விளக்கு பூஜை", type: "pournami" },
 
   // AUGUST
-  { date: "12-08-2026", day: "Wednesday", title: "Ammavasai Velvi", tamilTitle: "அமாவாசை வேள்வி", type: "Ammavasai" },
-  { date: "14-08-2026", day: "Friday", title: "55th Aadipooram Festival", tamilTitle: "55வது ஆடிப்பூர பெருவிழா", type: "festival" },
-  { date: "15-08-2026", day: "Saturday", title: "Independence Day", tamilTitle: "சுதந்திரதினம்", type: "holiday" },
-  { date: "26-08-2026", day: "Wednesday", title: "Milad un Nabi", tamilTitle: "மீலாடி நபி", type: "holiday" },
-  { date: "27-08-2026", day: "Thursday", title: "Pournami Pooja", tamilTitle: "பௌர்ணமி பூஜை", type: "pournami" },
+  { date: "02-08-2027", day: "Monday", title: "Ammavasai Velvi", tamilTitle: "அமாவாசை - வேள்வி", type: "Ammavasai" },
+  { date: "04-08-2027", day: "Wednesday", title: "56th Aadipooram Festival", tamilTitle: "சித்தர் பீடத்தில் 56வது ஆடிப்பூர பெருவிழா", type: "festival" },
+  { date: "05-08-2027", day: "Thursday", title: "56th Aadipooram Festival", tamilTitle: "சித்தர் பீடத்தில் 56வது ஆடிப்பூர பெருவிழா", type: "festival" },
+  { date: "16-08-2027", day: "Monday", title: "Pournami Pooja", tamilTitle: "பௌர்ணமி - ஓம்சக்தி விளக்கு பூஜை", type: "pournami" },
+  { date: "31-08-2027", day: "Tuesday", title: "Ammavasai Velvi", tamilTitle: "அமாவாசை - வேள்வி", type: "Ammavasai" },
 
   // SEPTEMBER
-  { date: "04-09-2026", day: "Friday", title: "Amma's Wedding Anniversary", tamilTitle: "திருமண நாள்", type: "festival" },
-  { date: "10-09-2026", day: "Thursday", title: "Ammavasai Velvi", tamilTitle: "அமாவாசை வேள்வி", type: "Ammavasai" },
-  { date: "14-09-2026", day: "Monday", title: "Vinayagar Chathurthi", tamilTitle: "விநாயகர் சதுர்த்தி", type: "holiday" },
-  { date: "26-09-2026", day: "Saturday", title: "Pournami Pooja", tamilTitle: "பௌர்ணமி பூஜை", type: "pournami" },
+  { date: "04-09-2027", day: "Saturday", title: "Amma's Wedding Anniversary", tamilTitle: "அம்மா அருள்மிகு பங்காருசித்தர் திருமதிஅம்மா அவர்களின் திருமண நாள்", type: "festival" },
+  { date: "15-09-2027", day: "Wednesday", title: "Pournami Pooja", tamilTitle: "பௌர்ணமி - ஓம்சக்தி விளக்கு பூஜை", type: "pournami" },
+  { date: "29-09-2027", day: "Wednesday", title: "Ammavasai Velvi", tamilTitle: "அமாவாசை - வேள்வி", type: "Ammavasai" },
+  { date: "30-09-2027", day: "Thursday", title: "Navarathri Starts", tamilTitle: "சித்தர்பீடத்தில் நவராத்திரி பெருவிழா ஆரம்பம்", type: "festival" },
 
   // OCTOBER
-  { date: "02-10-2026", day: "Friday", title: "Gandhi Jayanthi", tamilTitle: "காந்தி ஜெயந்தி", type: "holiday" },
-  { date: "10-10-2026", day: "Saturday", title: "Ammavasai Velvi", tamilTitle: "அமாவாசை வேள்வி", type: "Ammavasai" },
-  { date: "11-10-2026", day: "Sunday", title: "Navarathri Starts", tamilTitle: "நவராத்திரி ஆரம்பம்", type: "festival" },
-  { date: "19-10-2026", day: "Monday", title: "Mukthi Day / Saraswathi Pooja", tamilTitle: "முக்தி அடைந்தநாள்", type: "festival" },
-  { date: "25-10-2026", day: "Sunday", title: "Pournami Pooja", tamilTitle: "பௌர்ணமி பூஜை", type: "pournami" },
+  { date: "15-10-2027", day: "Friday", title: "Pournami Pooja", tamilTitle: "பௌர்ணமி - ஓம்சக்தி விளக்கு பூஜை", type: "pournami" },
+  { date: "19-10-2027", day: "Tuesday", title: "Mukthi Day (4th Year)", tamilTitle: "அம்மா அருள்மிகு பங்காருசித்தர் அவர்கள் முக்தி அடைந்த 4ஆம் ஆண்டு", type: "festival" },
+  { date: "29-10-2027", day: "Friday", title: "Ammavasai Velvi", tamilTitle: "அமாவாசை - வேள்வி", type: "Ammavasai" },
 
   // NOVEMBER
-  { date: "08-11-2026", day: "Sunday", title: "Deepavali / Ammavasai", tamilTitle: "தீபாவளி", type: "festival" },
-  { date: "24-11-2026", day: "Tuesday", title: "Pournami Pooja", tamilTitle: "பௌர்ணமி பூஜை", type: "pournami" },
+  { date: "13-11-2027", day: "Saturday", title: "Pournami Pooja", tamilTitle: "பௌர்ணமி - ஓம்சக்தி விளக்கு பூஜை", type: "pournami" },
+  { date: "27-11-2027", day: "Saturday", title: "Ammavasai Velvi", tamilTitle: "அமாவாசை - வேள்வி", type: "Ammavasai" },
 
   // DECEMBER
-  // { date: "08-12-2026", day: "Tuesday", title: "Ammavasai Velvi", tamilTitle: "அமாவாசை வேள்வி", type: "Ammavasai" },
-  { date: "23-12-2026", day: "Wednesday", title: "Pournami Pooja", tamilTitle: "பௌர்ணமி பூஜை", type: "pournami" },
-  { date: "25-12-2026", day: "Friday", title: "Christmas", tamilTitle: "கிறிஸ்துமஸ்", type: "holiday" },
+  { date: "13-12-2027", day: "Monday", title: "Pournami Pooja", tamilTitle: "பௌர்ணமி - ஓம்சக்தி விளக்கு பூஜை", type: "pournami" },
+  { date: "27-12-2027", day: "Monday", title: "Ammavasai Velvi", tamilTitle: "அமாவாசை - வேள்வி", type: "Ammavasai" },
 ];
 
 export default function CalendarPage() {
