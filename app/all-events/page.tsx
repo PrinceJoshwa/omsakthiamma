@@ -31,7 +31,9 @@ interface EventItem {
 
 const allEvents: EventItem[] = [
   //DECEMBER
-  { date: "19-12-2025", day: "Friday", title: "Ammavasai Velvi", tamilTitle: "அமாவாசை வேள்வி", type: "Ammavasai" },
+  // { date: "08-12-2026", day: "Tuesday", title: "Ammavasai Velvi", tamilTitle: "அமாவாசை வேள்வி", type: "Ammavasai" },
+  { date: "23-12-2026", day: "Wednesday", title: "Pournami Pooja", tamilTitle: "பௌர்ணமி பூஜை", type: "pournami" },
+  { date: "25-12-2026", day: "Friday", title: "Christmas", tamilTitle: "கிறிஸ்துமஸ்", type: "holiday" },
 
   // JANUARY
   { date: "01-01-2027", day: "Friday", title: "English New Year", tamilTitle: "ஆங்கில வருடப்பிறப்பு", type: "holiday" },
@@ -146,7 +148,7 @@ export default function CalendarPage() {
               Official Schedule
             </div>
             <h1 className="text-4xl md:text-6xl font-bold text-[#1a1a1a] mb-4 spiritual-text">
-              Divine Calendar 2026
+              Divine Calendar 2027
             </h1>
             <p className="text-lg text-[#1a1a1a]/80 max-w-2xl mx-auto">
               A complete schedule of Festivals, Ammavasai Velvi, Pournami Pooja, and holidays observed at Adhiparasakthi Siddhar Peedam.
